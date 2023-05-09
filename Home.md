@@ -9,5 +9,4 @@ Prepared by :
 ## Al-Jughaiman, Ibrahim (201031040)
 
 Submitted to : 
-## King Fahd University of
-## Petroleum and Minerals
+## King Fahd University of Petroleum and Minerals
